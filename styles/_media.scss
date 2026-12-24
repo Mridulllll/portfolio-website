@@ -1,176 +1,182 @@
-@media screen and (max-width: 1432px){
-    header{
-        padding: 0 !important;
-    }
-    .section{
-        padding: 7rem 11rem;
-    }
-    .contact-content-con{
-        flex-direction: column;
-        .right-contact{
-            margin-left: 0;
-            margin-top: 2.5rem;
+@mixin responsive {
+    // Keep room for the side rail in smaller windows.
+    @media (max-width: 56rem), (max-height: 39rem) {
+        :root { --rail: 5.25rem; }
+        .page { padding-top: 2rem; }
+
+        .controls {
+            a { min-width: 0; width: 100%; gap: .15rem; }
+            :focus-visible { outline-offset: -2px; }
+        }
+
+        .theme-btn {
+            width: 2.75rem;
+            height: 2.75rem;
+            right: calc((var(--rail) - 2.75rem) / 2);
         }
     }
 
-    .contact-content-con .right-contact .i-c-2{
-        flex-direction: column;
-    }
-    .contact-content-con .right-contact .i-c-2 :last-child{
-        margin-left: 0;
-        margin-top: 1.5rem;
-    }
-}
+    @media (orientation: landscape) and (max-height: 39rem) {
+        .theme-btn { top: .5rem; }
 
-@media screen and (max-width: 1070px){
-    .about-container{
-        grid-template-columns: 1fr;
-        .right-about{
-            padding-top: 2.5rem;
-        }
-    }
+        .controls {
+            // Leave room for the theme switch and scroll if all five links cannot fit.
+            top: calc(50% + 1.75rem);
+            max-height: calc(100svh - 4rem);
+            overflow-y: auto;
+            scrollbar-width: thin;
+            gap: clamp(.25rem, 1.5svh, .85rem);
 
-    .portfolios{
-        grid-template-columns: 1fr 1fr;
-    }
-    .blogs{
-        grid-template-columns: 1fr 1fr;
-    }
-
-    .main-title{
-        h2{
-            font-size: 4rem;
-            span{
-                font-size: 4rem;
-            }
-            .bg-text{
-                font-size: 4.5rem;
-            }
-        }
-    }
-}
-
-@media screen and (max-width: 970px){
-    .section{
-        padding: 7rem 6rem;
-    }
-
-    header{
-        margin-top: 3rem;
-        padding: 0;
-    }
-    header .right-header{
-        padding: 0 !important;
-    }
-
-    .theme-btn{
-        width: 50px;
-        height: 50px;
-    }
-
-    .header-content{
-        grid-template-columns: 1fr;
-        padding-bottom: 6rem;
-    }
-    
-    .left-header{
-        .h-shape{
-            display: none;
-        }
-    }
-    
-    .right-header{
-        grid-row: 1;
-        width: 90%;
-        margin: 0 auto;
-        .name{
-            font-size: 2.5rem !important;
-        }
-    }
-
-    .header-content .left-header .image{
-        margin: 0 auto;
-        width: 90%;
-    }
-
-    .controls{
-        top: auto;
-        bottom: 0;
-        flex-direction: row;
-        justify-content: center;
-        left: 50%;
-        transform: translateX(-50%);
-        width: 100%;
-        background-color: var(--color-grey-5);
-        .control{
-            margin: .6rem 1rem;
-        }
-    }
-}
-
-@media screen and (max-width: 700px){
-    .section{
-        padding: 7rem 3rem;
-    }
-
-    .about-stats{
-        .progress-bars{
-            grid-template-columns: 1fr;
-        }
-    }
-    .main-title{
-        h2{
-            font-size: 3rem;
-            span{
-                font-size: 3rem;
-            }
-            .bg-text{
-                font-size: 4rem;
-            }
-        }
-    }
-}
-
-@media screen and (max-width: 600px){
-
-    .about-container{
-        grid-template-columns: 1fr;
-        .right-about{
-            grid-template-columns: 1fr;
-            padding-top: 2.5rem;
-        }
-        .left-about{
-            padding-right: 0;
-            p{
-                padding-left: 0;
+            a { font-size: .75rem; line-height: 1.4; }
+            svg {
+                width: clamp(1.75rem, 8.5svh, 3rem);
+                padding: clamp(.35rem, 2svh, .78rem);
             }
         }
     }
 
-    .timeline{
-        grid-template-columns: 1fr;
-        padding-bottom: 6rem;
-    }
+    // In short windows, keep labels beside the icons to save vertical space.
+    @media (orientation: landscape) and (max-height: 20rem) {
+        .theme-btn {
+            top: .125rem;
+            right: calc((var(--rail) - 1.75rem) / 2);
+            width: 1.75rem;
+            height: 1.75rem;
+            padding: 0;
+            svg { width: 1.125rem; }
+        }
 
-    .portfolios{
-        grid-template-columns: 1fr;
-        padding-bottom: 6rem;
-    }
+        .controls {
+            top: calc(50% + 1rem);
+            max-height: calc(100svh - 2rem);
+            gap: clamp(0px, 4svh - .375rem, .5rem);
 
-    .blogs{
-        grid-template-columns: 1fr;
-        padding-bottom: 6rem;
-    }
-
-    .main-title{
-        h2{
-            font-size: 2rem;
-            span{
-                font-size: 2.5rem;
+            a {
+                grid-template-columns: 1.5rem auto;
+                justify-items: start;
+                align-items: center;
+                font-size: .6875rem;
             }
-            .bg-text{
-                font-size: 3rem;
+
+            svg { width: clamp(1.25rem, 15svh, 1.5rem); padding: .25rem; }
+        }
+    }
+
+    @media (max-width: 56rem), (max-height: 39rem), (orientation: portrait) {
+        .home {
+            min-height: calc(100svh - var(--bar-height, 0px));
+            padding: 5rem var(--gutter) 3rem;
+            gap: 5%;
+        }
+        .portrait {
+            // Let the frame grow with its width, keeping the portrait above the navigation.
+            height: auto;
+            aspect-ratio: 5 / 6;
+            max-height: calc(100svh - var(--bar-height, 0px) - 2rem);
+
+            img {
+                height: 160%;
+                top: 3%;
             }
         }
+    }
+
+    // Stack the photo and move navigation to the bottom together, including at square sizes.
+    @media (orientation: portrait) {
+        :root {
+            --bar-height: calc(5rem + env(safe-area-inset-bottom));
+            scroll-padding-bottom: var(--bar-height);
+        }
+
+        body {
+            --rail: 0px;
+            padding-bottom: var(--bar-height);
+        }
+
+        .controls {
+            inset: auto 0 0;
+            width: 100%;
+            min-height: var(--bar-height);
+            transform: none;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 0;
+            align-items: center;
+            background: var(--background);
+            border-top: 1px solid var(--line);
+            padding: .5rem 0 calc(.5rem + env(safe-area-inset-bottom));
+
+            a {
+                width: 100%;
+                min-width: 0;
+                font-size: clamp(.65rem, 3vw, .8125rem);
+                gap: .15rem;
+            }
+
+            svg { width: 2.45rem; padding: .62rem; }
+            :focus-visible { outline-offset: -2px; }
+        }
+
+        .theme-btn {
+            position: absolute;
+            top: 1.25rem;
+            right: var(--gutter);
+            width: 2.75rem;
+            height: 2.75rem;
+        }
+
+        .home {
+            grid-template-columns: minmax(0, 1fr);
+            gap: 1.5rem;
+            padding: 2.25rem var(--gutter) 2rem;
+            max-width: 37rem;
+            margin-inline: auto;
+            &::before { display: none; }
+        }
+
+        .intro { grid-row: 1; }
+    }
+
+    @media (max-width: 48rem) {
+        body { font-size: 1.05rem; }
+        h1 { font-size: clamp(2.65rem, 10.5vw, 4.5rem); }
+        .main-btn { gap: 1rem; padding-left: 1.25rem; }
+        .split {
+            grid-template-columns: minmax(0, 1fr);
+            gap: 2.5rem;
+            margin-top: 1.5rem;
+            padding-top: 2rem;
+        }
+        .details { border-left: none; padding-left: 0; }
+        .details dd { font-size: 1.1rem; }
+        .feature { max-width: 32rem; }
+    }
+
+    @media (orientation: landscape) and (max-height: 39rem) {
+        .home { padding-block: 1rem; }
+        // Keep the photo in view when the introduction needs to scroll.
+        .portrait { position: sticky; inset-block: 1rem; }
+        .intro {
+            font-size: 1rem;
+            line-height: 1.5;
+            h1 { font-size: clamp(1.35rem, min(12.8cqi, 9svh), 4rem); }
+            p + p { margin-top: .75rem; }
+        }
+        .actions { margin-top: 1.25rem; }
+        .profile-links { margin-top: .5rem; }
+    }
+
+    @media (orientation: landscape) and (max-width: 48rem),
+           (orientation: landscape) and (max-height: 31rem) {
+        .home { grid-template-columns: 39% minmax(0, 1fr); }
+        .intro { overflow-wrap: anywhere; }
+        .intro .degree { font-size: 1rem; margin-top: .8rem; }
+        .eyebrow { margin-bottom: .6rem; }
+    }
+
+    @media (orientation: landscape) and (max-width: 27rem) {
+        .home { padding: 1rem .5rem; }
+        .portrait { align-self: start; }
+        .intro .main-btn::after { display: none; }
+        .intro .main-btn { padding: .5rem .75rem; }
     }
 }

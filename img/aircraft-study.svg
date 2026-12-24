@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     viewBox="0 0 700 620" width="700" height="620" fill="none">
+  <title>Aircraft design study</title>
+  <desc>A plan view of a twin-engine passenger jet with swept wings, engine nacelles and control surfaces.</desc>
+  <defs>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 .5H.5V36" stroke="#90bad4" stroke-opacity=".09" fill="none"/>
+    </pattern>
+    <radialGradient id="field">
+      <stop stop-color="#213142"/>
+      <stop offset="1" stop-color="#141926"/>
+    </radialGradient>
+    <linearGradient id="skin">
+      <stop stop-color="#263949"/>
+      <stop offset=".18" stop-color="#3e5468"/>
+      <stop offset=".43" stop-color="#51677a"/>
+      <stop offset=".84" stop-color="#2e4153"/>
+      <stop offset="1" stop-color="#1b2b3a"/>
+    </linearGradient>
+    <linearGradient id="wing" x2=".28" y2="1">
+      <stop stop-color="#41586d"/>
+      <stop offset=".6" stop-color="#2b4052"/>
+      <stop offset="1" stop-color="#1b2b3b"/>
+    </linearGradient>
+    <pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse">
+      <path d="M-1 1L1-1M0 5L5 0M4 6L6 4" stroke="#b3d2e7" stroke-width=".6" opacity=".58" fill="none"/>
+    </pattern>
+
+    <!-- Each assembly is mirrored across the longitudinal axis. -->
+    <g id="nacelle">
+      <path d="M-13-29L-11-9Q0 0 11-9L13-29Z" fill="#192534"/>
+      <path d="M-20-80Q-26-63-18-28Q0-21 18-28Q26-63 20-80Q0-83-20-80Z"
+            fill="url(#skin)" stroke-width="1.7"/>
+      <path d="M-21-76Q0-79 21-76M-22-68Q0-70 22-68M-21-47Q0-43 21-47M-20-37Q0-32 20-37"
+            stroke="#a8bfd3" stroke-width=".85"/>
+      <path d="M-20-80Q0-83 20-80" stroke="#35d487" stroke-width="3"/>
+      <path d="M0-67Q6-65 8-27L0 0L-8-27Q-6-65 0-67Z" fill="#243344"/>
+    </g>
+    <path id="fairing" d="M-4-7Q-5 10 0 22Q5 10 4-7" fill="#34495b"/>
+    <g id="side">
+      <use xlink:href="#nacelle" x="92"/>
+      <use xlink:href="#fairing" x="73" y="52"/>
+      <use xlink:href="#fairing" x="139" y="53"/>
+      <use xlink:href="#fairing" x="204" y="72"/>
+      <path d="M23-70L273 52Q283 57 290 68L301 86L299 96L273 94L115 45L23 62Z"
+            fill="url(#wing)" stroke-width="1.8"/>
+      <!-- Leading-edge slats, spars, spoilers, flaps and ailerons. -->
+      <g stroke="#b6cede" stroke-width=".9">
+        <path d="M32-57L271 58L276 74L115 19L31 28M31-44L272 67M115-18V45"/>
+        <path d="M37 38L115 29L215 62V76L115 45L37 59Z" fill="url(#hatch)"/>
+        <path d="M37 49L115 38L215 70M73 23V52M139 27V52M164 36V60M189 45V68M215 54V63"/>
+        <path d="M66-49V-41M124-21V-13M175 4V12M230 31V38M271 51V59"/>
+        <path d="M218 63L274 82V94L218 77Z" fill="#365064"/>
+        <path d="M270 51L278 94M291 70L295 96"/>
+      </g>
+      <path d="M274 53Q284 59 290 68L301 86L299 96L292 95L286 69Z"
+            stroke="#35d487" fill="#35d487" fill-opacity=".4"/>
+      <path d="M22-79Q34-62 38-23L42 57Q41 81 20 123" fill="url(#skin)"/>
+      <!-- Horizontal stabilizer and elevator. -->
+      <path d="M9 170L109 248Q113 251 114 268L11 253Z" fill="url(#wing)" stroke-width="1.6"/>
+      <path d="M14 182L109 254M18 219L113 258M16 232L113 261M54 243V259M89 254V264"
+            stroke="#acc6da" stroke-width=".9"/>
+    </g>
+    <g id="details">
+      <path d="M1-272L9-271L12-262L1-264ZM11-270L17-265L19-256L14-261ZM19-263L23-256L24-249L21-254Z"
+            fill="#0b1725" stroke-width=".85"/>
+      <path d="M25-239Q17-233 0-233M28-187H0M28-109H0M28 0H0M28 107H0M24 176H0M19 210H0M11 252H0"
+            stroke="#adc4d6" stroke-width=".65" opacity=".65"/>
+      <path d="M26-200V-34M26 8V142" stroke-width="2.1" stroke-dasharray="3 5.5"/>
+      <path d="M22-224H27V-207H22ZM22-26H28V-17H22ZM22-12H28V-3H22ZM19 153H26L25 170H18Z"
+            fill="#243849" stroke-width=".85"/>
+      <path d="M20 181Q17 204 10 219M22-64V69" stroke-width=".9" opacity=".65"/>
+    </g>
+    <path id="registration" d="M-6 0H6M0-6V6"/>
+  </defs>
+
+  <rect width="700" height="620" fill="url(#field)"/>
+  <rect width="700" height="620" fill="url(#grid)"/>
+  <g stroke="#8db2c9" stroke-width="1" opacity=".55">
+    <use xlink:href="#registration" x="36" y="36"/>
+    <use xlink:href="#registration" x="664" y="36"/>
+    <use xlink:href="#registration" x="36" y="584"/>
+    <use xlink:href="#registration" x="664" y="584"/>
+  </g>
+  <g transform="translate(371 305) rotate(25)" stroke-linejoin="round">
+    <g stroke="#90b5ca" opacity=".28">
+      <circle r="237"/>
+      <circle r="224" stroke-dasharray="2 8"/>
+      <path d="M-370 0H330M0-336V330M-352 121H301" stroke-dasharray="16 4 2 4"/>
+      <path d="M-301 73V139M301 73V139M-337 83L-270 50M337 83L270 50"/>
+    </g>
+    <g stroke="#35d487" stroke-width="1.25">
+      <path d="M-301 107V135M301 107V135M-301 121H301M-306 126L-296 116M296 126L306 116"/>
+      <path d="M-92-81V-178M92-81V-178M-92-164H92" stroke-dasharray="6 4" opacity=".6"/>
+      <path d="M-97-159L-87-169M87-159L97-169"/>
+    </g>
+    <g stroke="#e0edf5" stroke-width="1.15">
+      <use xlink:href="#side"/>
+      <use xlink:href="#side" transform="scale(-1 1)"/>
+      <path d="M0-300C-11-300-28-273-28-222V136C-28 193-10 249-5 286Q0 312 5 286C10 249 28 193 28 136V-222C28-273 11-300 0-300Z"
+            fill="url(#skin)" stroke-width="1.9"/>
+      <use xlink:href="#details"/>
+      <use xlink:href="#details" transform="scale(-1 1)"/>
+      <path d="M0 120C-4 155-8 193-5 228L-1 293H1L5 228Q7 181 0 120Z" fill="#203347"/>
+      <path d="M0 172V273M-4 234H4"/>
+    </g>
+    <path d="M0-330V315" stroke="#35d487" stroke-width="1" stroke-dasharray="13 5 2 5" opacity=".8"/>
+  </g>
+</svg>
