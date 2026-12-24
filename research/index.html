@@ -5,9 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Research | Mridul Neupane</title>
     <link rel="icon" type="image/svg+xml" sizes="any" href="../img/icons/research.svg">
-    <meta name="description" content="Explore Mridul Neupane’s research interests in aircraft design, wing geometry and flight performance.">
-    <link rel="stylesheet" href="../styles/styles.css?v=2">
-    <script src="../app.js?v=2" defer></script>
+    <meta name="description" content="Mridul Neupane’s aerospace research, publications and projects in structural mechanics, flight simulation and experimental rocketry.">
+    <link rel="stylesheet" href="../styles/styles.css?v=3">
+    <script src="../app.js?v=3" defer></script>
 </head>
 <body>
     <a class="skip" href="#main">Skip to content</a>
@@ -21,9 +21,9 @@
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 7a4 4 0 1 1-8 0 4 4 0 0 1 8 0ZM4 21a8 7 0 0 1 16 0"/></svg>
                 About Me
             </a>
-            <a href="../projects/">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h6l2 2h10v12H3zM3 11h18"/></svg>
-                Projects
+            <a href="../experience/">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2M4 6h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2ZM2 11l10 3 10-3M12 12v4"/></svg>
+                Experience
             </a>
             <a href="../research/" aria-current="page">
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3h8m-6 0v7L4 20a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1l-6-10V3M8 14h8"/></svg>
@@ -48,17 +48,156 @@
             Mridul Neupane
         </a>
         <h1>Research<span>.</span></h1>
-        <div class="split">
-            <section>
-                <p class="eyebrow">Research interests</p>
-                <h2>Aircraft design</h2>
-                <p>I’m interested in how the shape of an aircraft affects the way it flies.</p>
-                <p>Take the sweep of a wing, for example. How does changing that angle affect lift and drag during takeoff compared with cruise?</p>
-                <a class="main-btn" href="../contacts/">Get in touch</a>
-            </section>
-            <img class="feature" src="../img/aircraft-study.svg" width="700" height="620"
-                alt="Plan view of a twin-engine aircraft showing the sweep of its wings">
+        <p class="lead">Research interests include analytical modeling, numerical simulation, and automated engineering workflows across aerospace systems. Whether investigating complex physical phenomena, validating system performance, or developing custom computational tools, the focus is on turning theoretical mechanics into reliable, testable models.</p>
+        <div class="section-links" aria-label="Research sections" role="navigation">
+            <a class="text-link" href="#current-research">Current research</a>
+            <a class="text-link" href="#publications">Publications &amp; presentations</a>
+            <a class="text-link" href="#academic-projects">Academic projects</a>
+            <a class="text-link" href="#personal-projects">Personal projects</a>
         </div>
+
+        <section class="split" id="current-research">
+            <div>
+                <p class="eyebrow">Current research</p>
+                <h2>Lightweight sandwich structures</h2>
+                <p>Research at TU Darmstadt’s <span lang="de">Fachgebiet für Leichtbau und Strukturmechanik</span> (LSM) examines how the geometry of a sandwich panel’s core affects its response to loads.</p>
+                <h3>Four-point bending</h3>
+                <p>Analytical models and numerical simulations examine how additively manufactured panels with surface-based lattice cores deform under four-point bending.</p>
+                <h3>Honeycomb buckling</h3>
+                <p>The analysis considers both local buckling of individual cell walls and global buckling across hierarchical honeycomb cores.</p>
+            </div>
+            <figure>
+                <img class="feature" src="../img/gyroid-beam.webp" width="1200" height="660"
+                    alt="A green sheet gyroid core bonded between two flat metal face sheets">
+                <figcaption>Sandwich beam with a gyroid triply periodic minimal surface (TPMS) core</figcaption>
+            </figure>
+        </section>
+
+        <section class="section-rule" id="publications">
+            <h2>Publications &amp; presentations</h2>
+            <article class="paper" id="aiaa-2026">
+                <p class="eyebrow">Conference paper · AIAA SciTech Forum · January 2026</p>
+                <h3>Design, Development, and Testing of an Indigenous Sounding Rocket in Nepal</h3>
+                <p>Nischal Shrestha, <strong>Mridul Neupane</strong>, Prashant Giri, Sashakta Kharel, Prabin Bhattarai, Sudip Bhattrai, Nishchal Poudel</p>
+                <a class="text-link" href="https://doi.org/10.2514/6.2026-2449" target="_blank" rel="noopener noreferrer">DOI 10.2514/6.2026-2449 <span aria-hidden="true">↗</span></a>
+                <a class="text-link" href="#sounding-rocket">Sounding rocket project ↓</a>
+            </article>
+            <article class="paper" id="passenger-aircraft-poster">
+                <p class="eyebrow">Poster · Pulchowk Campus, Tribhuvan University</p>
+                <h3>Design and Detailed Analysis of a Passenger Aircraft</h3>
+                <p>Presented to delegates from aviation institutes and civil aviation regulatory authorities.</p>
+                <a class="text-link" href="#passenger-aircraft">Passenger aircraft project ↓</a>
+            </article>
+            <article class="paper" id="vetomac-2022">
+                <p class="eyebrow">Poster · VETOMAC 2022</p>
+                <h3>Effect of Different Configurations of Bladeless Wind Turbines (BWTs) on Vortex Induced Vibration (VIV) Response</h3>
+                <p>Presented at the 17th International Conference on Vibration Engineering and Technology of Machinery.</p>
+                <a class="text-link" href="#wind-turbines">Wind turbine project ↓</a>
+            </article>
+        </section>
+
+        <section class="section-rule" id="academic-projects">
+            <h2>Academic projects</h2>
+            <p class="prose">Most of these projects were team efforts, from modeling fatigue cracks in metal to collecting atmospheric data in flight.</p>
+            <div class="project-grid">
+                <article id="crack-closure">
+                    <img class="drawing" src="../img/crack-closure.svg" alt="A horizontal crack in the center of a rectangular plate, with a magnified view of the oxide layers on the crack faces">
+                    <p class="period">Advanced Design Project · May – Dec 2026</p>
+                    <h3>Oxidation-induced crack closure</h3>
+                    <p class="institution" lang="de">Staatliche Materialprüfungsanstalt Darmstadt &amp; Institut für Werkstoffkunde (MPA-IfW), TU Darmstadt</p>
+                    <p>The study examined how oxide layers affect fatigue crack closure in Inconel 718 at 650 °C.</p>
+                    <p class="topics">Abaqus · Fracture mechanics</p>
+                    <details>
+                        <summary>View details</summary>
+                        <p>An automated finite element workflow modeled the interaction between the oxide layers and opposing crack faces.</p>
+                    </details>
+                </article>
+                <article id="local-buckling">
+                    <img class="drawing" src="../img/stiffened-shell.svg" alt="Three longitudinal omega stringers on the inner surface of a curved shell">
+                    <p class="period">Advanced Design Project · Oct 2025 – Mar 2026</p>
+                    <h3>Local buckling of curved shells</h3>
+                    <p class="institution" lang="de">Fachgebiet für Leichtbau und Strukturmechanik (LSM), TU Darmstadt</p>
+                    <p>The study examined local buckling in curved shells under axial compression.</p>
+                    <p class="topics">Analytical modeling · Structural stability</p>
+                    <details>
+                        <summary>View details</summary>
+                        <p>A closed-form model predicts the onset of buckling for a shell reinforced with longitudinal omega stringers on its inner surface.</p>
+                    </details>
+                </article>
+                <article id="sounding-rocket">
+                    <img class="drawing" src="../img/sounding-rocket.svg" alt="Illustration of a sounding rocket above a mountain range" loading="lazy">
+                    <p class="period">Undergraduate thesis · May 2023 – Apr 2024</p>
+                    <h3>Sounding rocket for atmospheric studies</h3>
+                    <p class="institution">Pulchowk Campus, Tribhuvan University</p>
+                    <p>A sounding rocket carried a sensor payload to collect atmospheric data during flight.</p>
+                    <p class="topics">Payload integration · Flight testing</p>
+                    <details>
+                        <summary>View details</summary>
+                        <p>The undergraduate thesis covered payload design and integration. Launches provided in-flight measurements and tested the rocket’s recovery system.</p>
+                    </details>
+                    <a class="text-link" href="#aiaa-2026">See the conference paper ↑</a>
+                </article>
+                <article id="passenger-aircraft">
+                    <img class="drawing" src="../img/aircraft-study.svg" alt="Illustrated plan view of a passenger aircraft" loading="lazy">
+                    <p class="period">Poster presentation · Nov 2022 – Oct 2023</p>
+                    <h3>Passenger aircraft design and analysis</h3>
+                    <p class="institution">Pulchowk Campus, Tribhuvan University</p>
+                    <p>A conceptual passenger aircraft design combined preliminary sizing with performance and stability analysis.</p>
+                    <p class="topics">Aircraft design · Flight simulation</p>
+                    <details>
+                        <summary>View details</summary>
+                        <p>The study estimated the aircraft’s neutral point and used flight simulations to assess handling qualities. A poster summarized the findings for aviation institutes and regulators.</p>
+                    </details>
+                </article>
+                <article id="piper-j3-cub">
+                    <img class="drawing" src="../img/piper-j3-cub.webp" alt="Assembled Piper J-3 Cub structural model with exposed wing ribs, spars and fuselage framework" loading="lazy">
+                    <p class="period">Manufacturing Lab · Nov 2022 – Apr 2023</p>
+                    <h3>Design and Fabrication of a Piper J-3 Cub Structural Model</h3>
+                    <p class="institution">Pulchowk Campus, Tribhuvan University</p>
+                    <p>The project involved designing a Piper J-3 Cub structural model in CATIA and assembling it from laser-cut 5 mm plywood using interlocking T-slot joints.</p>
+                    <p class="topics">CATIA · CAD/CAM · CNC laser cutting</p>
+                    <details>
+                        <summary>View details</summary>
+                        <p>The digital assembly helped verify the fit of each joint. The part profiles were nested in Aspire to minimize material waste, then exported to RDWorks for laser cutting.</p>
+                    </details>
+                </article>
+                <article id="wind-turbines">
+                    <img class="drawing" src="../img/turbine-wake.svg" alt="Schematic of alternating vortices downstream of a bluff body" loading="lazy">
+                    <p class="period">Academic project · May – Oct 2022</p>
+                    <h3>Bladeless wind turbines</h3>
+                    <p class="institution">Pulchowk Campus, Tribhuvan University</p>
+                    <p>The study explored the use of vortex-induced vibration to harvest wind energy at airports.</p>
+                    <p class="topics">ANSYS Fluent · Fluid mechanics</p>
+                    <details>
+                        <summary>View details</summary>
+                        <p>Flow simulations compared different bluff body shapes to examine how geometry affects vortex-induced vibration.</p>
+                    </details>
+                    <a class="text-link" href="#vetomac-2022">See the VETOMAC poster entry ↑</a>
+                </article>
+                <article id="supersonic-nozzle">
+                    <img class="drawing" src="../img/nozzle.svg" alt="Illustration of a nozzle contour and intersecting characteristic lines" loading="lazy">
+                    <p class="period">Compressible flow</p>
+                    <h3>Supersonic nozzle design</h3>
+                    <p>A numerical program calculates the wall contours of a supersonic nozzle.</p>
+                    <p class="topics">Compressible flow · Numerical methods</p>
+                    <details>
+                        <summary>View details</summary>
+                        <p>The method of characteristics traces intersecting characteristic lines through the supersonic flow field to determine the nozzle wall profile.</p>
+                    </details>
+                </article>
+            </div>
+        </section>
+
+        <section class="section-rule" id="personal-projects">
+            <h2>Personal projects</h2>
+            <article class="paper">
+                <p class="eyebrow">HTML · SCSS · JavaScript</p>
+                <h3>Portfolio website</h3>
+                <p>This five-page portfolio adapts its navigation to the window’s orientation and saves the selected color theme between visits.</p>
+                <a class="text-link" href="https://github.com/Mridulllll/portfolio-website" target="_blank" rel="noopener noreferrer">View on GitHub <span aria-hidden="true">↗</span></a>
+            </article>
+            <a class="main-btn" href="../contacts/">Get in touch</a>
+        </section>
     </main>
 </body>
 </html>

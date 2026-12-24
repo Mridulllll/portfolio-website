@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="240" viewBox="0 0 500 240" fill="none">
+  <title>Alternating vortices in the wake of a bluff body</title>
+  <defs>
+    <radialGradient id="body" cx=".35" cy=".25">
+      <stop stop-color="#6c8ea4"/><stop offset="1" stop-color="#253b50"/>
+    </radialGradient>
+    <path id="vortex" d="M-78 3C-53 4-36-27-4-27C32-27 36 23 0 23C-24 23-25-15-1-15C18-15 17 11 1 11C-10 11-10-4 0-4"/>
+    <g id="flow" stroke="#91b9ce">
+      <path d="M0 26Q71 22 161 33T342 31T500 28M0 44Q70 34 162 44T342 44T500 40M0 66Q85 41 167 60T310 56T500 58"/>
+      <path d="M0 100C48 92 69 43 138 87S240 128 285 86 377 61 393 81 451 122 500 84" stroke="#5ebaa5"/>
+      <path d="M0 80C116 35 123 61 181 94S258 90 284 76 351 48 413 85 478 76 500 75"/>
+    </g>
+  </defs>
+  <g stroke-width="1.5" opacity=".69">
+    <use href="#flow"/><use href="#flow" transform="translate(0 240) scale(1 -1)"/>
+  </g>
+  <g stroke-width="2.5">
+    <use href="#vortex" x="202" y="106" stroke="#64efb3"/>
+    <use href="#vortex" transform="translate(262 148) scale(1 -1)" stroke="#9ed5fa"/>
+    <use href="#vortex" x="332" y="96" stroke="#64efb3"/>
+    <use href="#vortex" transform="translate(402 143) scale(1 -1)" stroke="#9ed5fa"/>
+    <use href="#vortex" x="474" y="99" stroke="#64efb3"/>
+  </g>
+  <path d="M0 120H500" stroke="#a9c8da" stroke-dasharray="14 5 2 5" opacity=".5"/>
+  <circle cx="97" cy="120" r="44" fill="url(#body)" stroke="#c1dced" stroke-width="2"/>
+  <path d="M90 120h14m-7-7v14" stroke="#c1dced"/>
+</svg>

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
-     viewBox="0 0 700 620" width="700" height="620" fill="none">
+     viewBox="-300 -2 1300 624" width="1300" height="624" fill="none">
   <title>Aircraft design study</title>
   <desc>A plan view of a twin-engine passenger jet with swept wings, engine nacelles and control surfaces.</desc>
   <defs>
@@ -74,15 +74,15 @@
     <path id="registration" d="M-6 0H6M0-6V6"/>
   </defs>
 
-  <rect width="700" height="620" fill="url(#field)"/>
-  <rect width="700" height="620" fill="url(#grid)"/>
+  <rect x="-300" y="-2" width="1300" height="624" fill="url(#field)"/>
+  <rect x="-300" y="-2" width="1300" height="624" fill="url(#grid)"/>
   <g stroke="#8db2c9" stroke-width="1" opacity=".55">
-    <use xlink:href="#registration" x="36" y="36"/>
-    <use xlink:href="#registration" x="664" y="36"/>
-    <use xlink:href="#registration" x="36" y="584"/>
-    <use xlink:href="#registration" x="664" y="584"/>
+    <use xlink:href="#registration" x="-246" y="52"/>
+    <use xlink:href="#registration" x="946" y="52"/>
+    <use xlink:href="#registration" x="-246" y="568"/>
+    <use xlink:href="#registration" x="946" y="568"/>
   </g>
-  <g transform="translate(371 305) rotate(25)" stroke-linejoin="round">
+  <g transform="translate(371 305) rotate(31)" stroke-linejoin="round">
     <g stroke="#90b5ca" opacity=".28">
       <circle r="237"/>
       <circle r="224" stroke-dasharray="2 8"/>

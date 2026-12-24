@@ -37,6 +37,7 @@
 
     // In short windows, keep labels beside the icons to save vertical space.
     @media (orientation: landscape) and (max-height: 20rem) {
+        :root { --rail: 5.75rem; }
         .theme-btn {
             top: .125rem;
             right: calc((var(--rail) - 1.75rem) / 2);
@@ -108,7 +109,7 @@
             a {
                 width: 100%;
                 min-width: 0;
-                font-size: clamp(.65rem, 3vw, .8125rem);
+                font-size: clamp(.6rem, 3vw, .8125rem);
                 gap: .15rem;
             }
 
@@ -146,8 +147,7 @@
             margin-top: 1.5rem;
             padding-top: 2rem;
         }
-        .details { border-left: none; padding-left: 0; }
-        .details dd { font-size: 1.1rem; }
+        .background-grid, .project-grid { grid-template-columns: minmax(0, 1fr); }
         .feature { max-width: 32rem; }
     }
 
@@ -175,6 +175,10 @@
 
     @media (orientation: landscape) and (max-width: 27rem) {
         .home { padding: 1rem .5rem; }
+        .page { width: calc(100% - 1.5rem); }
+        .page h1 { font-size: clamp(1.75rem, 9vw, 2.65rem); }
+        .page .main-btn { gap: .5rem; padding-left: .6rem; }
+        .contact-links a { gap: .5rem; }
         .portrait { align-self: start; }
         .intro .main-btn::after { display: none; }
         .intro .main-btn { padding: .5rem .75rem; }

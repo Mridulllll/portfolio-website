@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="240" viewBox="0 0 500 240" fill="none">
+  <title>Horizontal fatigue crack at the center of a rectangular plate and detail of the oxide layers</title>
+  <defs>
+    <pattern id="metal" width="23" height="23" patternUnits="userSpaceOnUse">
+      <rect width="23" height="23" fill="#324a60"/>
+      <path d="M23 0H0V23L23 0" stroke="#7191a9" stroke-width=".75"/>
+    </pattern>
+    <clipPath id="lens"><circle cx="365" cy="120" r="87"/></clipPath>
+    <linearGradient id="alloy" x2="0" y2="1">
+      <stop stop-color="#21374b"/><stop offset=".5" stop-color="#60839b"/><stop offset="1" stop-color="#21374b"/>
+    </linearGradient>
+  </defs>
+  <g stroke-linejoin="round">
+    <rect x="44" y="43" width="198" height="154" fill="url(#metal)" stroke="#d4e4ee" stroke-width="1.5"/>
+    <path d="M74 120 104 117 124 118 140 114 155 118 174 116 212 120
+             174 123 155 126 140 122 124 126 104 123Z"
+          fill="#11212e" stroke="#5fe4a9" stroke-width="2.5"/>
+    <circle cx="143" cy="120" r="33" stroke="#f1fbff" stroke-width="1.5"/>
+    <path d="M135 88 344 35.6M135 152 344 204.4" stroke="#c9e2f5" stroke-dasharray="5 5"/>
+    <g clip-path="url(#lens)">
+      <path d="M273 26H456V213H273Z" fill="url(#alloy)"/>
+      <path d="M273 97 309 110 353 90 387 111 434 103 461 115V142L428 132 387 139 353 117 314 144 273 132Z"
+            fill="#11212e" stroke="#5fe4a9" stroke-width="11"/>
+      <path d="M303 107 327 55 370 50 379 26M353 90 370 50 400 78 444 68M400 78 389 109M344 127 359 171 395 183 418 135M359 171 341 202M395 183 420 203"
+            stroke="#b1c7d7" opacity=".6"/>
+    </g>
+    <circle cx="365" cy="120" r="87" stroke="#d4e4ee" stroke-width="2"/>
+  </g>
+</svg>

@@ -7,11 +7,17 @@ use a local web server such as VS Code Live Server to preview the clean URLs.
 | --- | --- | --- |
 | Home | `index.html` | `/` |
 | About Me | `about/index.html` | `/about/` |
-| Projects | `projects/index.html` | `/projects/` |
+| Experience | `experience/index.html` | `/experience/` |
 | Research | `research/index.html` | `/research/` |
 | Contacts | `contacts/index.html` | `/contacts/` |
 
-Each HTML file contains its own navigation and page content. When editing the
+Academic and personal projects live in `research/index.html`. Link to
+`/research/#academic-projects` or `/research/#personal-projects` on the web.
+On hosts that serve the root `404.html` for missing URLs, the fallback
+forwards old Projects bookmarks to Research and preserves section IDs.
+For local file previews, open `research/index.html` directly.
+
+Each of the five pages contains its own navigation and page content. When editing the
 navigation, update all five files and keep `aria-current="page"` on the current
 page’s link.
 

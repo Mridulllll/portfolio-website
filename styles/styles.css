@@ -204,12 +204,12 @@ p + .main-btn {
   margin-top: 2rem;
 }
 
-.text-link, dd a {
+.text-link {
   text-decoration: underline;
   text-decoration-color: var(--accent);
   text-underline-offset: 0.32em;
 }
-.text-link:hover, dd a:hover {
+.text-link:hover {
   color: var(--accent);
 }
 
@@ -353,9 +353,227 @@ p + .main-btn {
 }
 .page {
   max-width: 70rem;
-  padding: clamp(2rem, 10svh, 8rem) 0 3rem;
+  padding: clamp(2rem, 6svh, 5rem) 0 4rem;
   margin-inline: auto;
   width: calc(100% - 2 * var(--gutter));
+  overflow-wrap: anywhere;
+}
+.page h3 {
+  font-size: clamp(1.2rem, 1.6vw, 1.45rem);
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+.page h3 + p, .page .timeline p + p {
+  margin-top: 0.5rem;
+}
+.page p + h3 {
+  margin-top: 1.5rem;
+}
+.page article, .page section, .page figure, .page .split > div {
+  min-width: 0;
+}
+.page .main-btn {
+  max-width: 100%;
+  margin-top: 2rem;
+}
+.page .main-btn::after {
+  flex-shrink: 0;
+}
+
+.lead, .prose {
+  max-width: 68ch;
+  text-wrap: pretty;
+}
+
+.lead {
+  font-size: clamp(1.125rem, 1.55vw, 1.375rem);
+}
+
+.section-rule {
+  margin-top: clamp(2.5rem, 5vw, 4rem);
+  border-top: 1px solid var(--line);
+  padding-top: clamp(2rem, 4vw, 3rem);
+  scroll-margin-top: 1rem;
+}
+
+.background-grid, .project-grid, .skills {
+  display: grid;
+  gap: clamp(2.25rem, 4vw, 3rem);
+}
+
+.background-grid, .project-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.timeline, h2 + .background-grid, .skills {
+  margin-top: 2rem;
+}
+
+.timeline {
+  list-style: none;
+  padding-left: 0.35rem;
+}
+.timeline li {
+  position: relative;
+  border-left: 1px solid var(--line);
+  padding-left: 1.5rem;
+}
+.timeline li + li {
+  padding-top: 2rem;
+}
+.timeline li::before {
+  content: "";
+  position: absolute;
+  left: -0.35rem;
+  margin-top: 0.42rem;
+  width: 0.65rem;
+  height: 0.65rem;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 0 0.35rem var(--background);
+}
+
+.page .period {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--accent);
+  margin-bottom: 0.5rem;
+  font-variant-numeric: tabular-nums;
+  max-width: none;
+}
+.page .period + h3 {
+  margin-top: 0;
+}
+
+.page .institution {
+  margin-top: 0.75rem;
+  max-width: none;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.45;
+  color: var(--text);
+  text-wrap: pretty;
+  hyphens: auto;
+}
+.page .institution + p {
+  margin-top: 0.75rem;
+}
+
+.skills {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  row-gap: 1.5rem;
+}
+.skills dd {
+  margin-top: 0.25rem;
+}
+
+.background-grid .skills {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+  column-gap: 1.5rem;
+}
+
+.work-history p {
+  max-width: 68ch;
+}
+
+.section-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.75rem;
+  margin-top: 1.6rem;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+#current-research, .paper {
+  scroll-margin-top: 1.5rem;
+}
+
+figcaption {
+  margin-top: 0.75rem;
+  font-size: 0.9375rem;
+  color: var(--muted);
+}
+
+.paper {
+  margin-top: 2rem;
+  padding: clamp(1.25rem, 3vw, 2.5rem);
+  border-left: 0.25rem solid var(--accent);
+  background: var(--surface);
+}
+.paper .eyebrow {
+  max-width: none;
+}
+.paper .eyebrow + h3 {
+  margin-top: 0;
+}
+.paper h3 {
+  max-width: 50ch;
+  font-size: clamp(1.35rem, 2.5vw, 2rem);
+}
+.paper h3 + p {
+  max-width: 74ch;
+  margin-top: 1rem;
+}
+.paper strong {
+  color: var(--text);
+}
+.paper .text-link {
+  display: inline-block;
+  margin-top: 1.4rem;
+}
+.paper .text-link + .text-link {
+  margin-left: 1.5rem;
+}
+
+.project-grid {
+  margin-top: 2.5rem;
+}
+.project-grid h3 {
+  font-size: clamp(1.6rem, 2.3vw, 2.1rem);
+  line-height: 1.15;
+}
+.project-grid .topics {
+  font-size: 0.9375rem;
+  font-weight: 600;
+}
+.project-grid details {
+  margin-top: 1rem;
+  border-top: 1px solid var(--line);
+}
+.project-grid summary {
+  width: fit-content;
+  color: var(--accent);
+  font-weight: 600;
+  font-size: 1rem;
+  padding-block: 0.65rem;
+  cursor: pointer;
+}
+.project-grid .text-link {
+  display: inline-block;
+  margin-top: 1rem;
+}
+.project-grid article {
+  scroll-margin-top: 1.5rem;
+}
+
+.drawing, .feature {
+  display: block;
+  width: 100%;
+  border-radius: 0.85rem;
+  border: 1px solid #344556;
+  background: linear-gradient(rgba(144, 186, 212, 0.0705882353) 1px, transparent 1px) center/28px 28px, linear-gradient(90deg, rgba(144, 186, 212, 0.0705882353) 1px, transparent 1px) center/28px 28px, radial-gradient(ellipse at center, #213142, #141926);
+}
+
+.drawing {
+  aspect-ratio: 500/240;
+  object-fit: contain;
+  margin-bottom: 1.4rem;
+}
+
+#piper-j3-cub .drawing {
+  padding-block: 3%;
 }
 
 .signature {
@@ -385,23 +603,37 @@ p + .main-btn {
 }
 
 .feature {
-  display: block;
-  width: 100%;
   height: auto;
-  border-radius: 1rem;
+  padding-block: 6%;
 }
 
-.details {
-  border-left: 1px solid var(--line);
-  padding-left: clamp(2rem, 5vw, 5rem);
+.contact-email {
+  display: inline-block;
+  margin-top: 1.75rem;
+  font-weight: 600;
 }
-.details dt:not(:first-child) {
-  margin-top: 1.65rem;
+
+.contact-links a {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.1rem 0;
+  font-weight: 600;
 }
-.details dd {
-  margin-top: 0.35rem;
-  font-size: 1.2rem;
-  overflow-wrap: anywhere;
+.contact-links a + a {
+  border-top: 1px solid var(--line);
+}
+.contact-links svg {
+  width: 1.6rem;
+  color: var(--accent);
+  flex-shrink: 0;
+}
+.contact-links span {
+  margin-left: auto;
+  color: var(--muted);
+}
+.contact-links a:hover, .contact-links a:hover span {
+  color: var(--accent);
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -463,6 +695,9 @@ p + .main-btn {
   }
 }
 @media (orientation: landscape) and (max-height: 20rem) {
+  :root {
+    --rail: 5.75rem;
+  }
   .theme-btn {
     top: 0.125rem;
     right: calc((var(--rail) - 1.75rem) / 2);
@@ -529,7 +764,7 @@ p + .main-btn {
   .controls a {
     width: 100%;
     min-width: 0;
-    font-size: clamp(0.65rem, 3vw, 0.8125rem);
+    font-size: clamp(0.6rem, 3vw, 0.8125rem);
     gap: 0.15rem;
   }
   .controls svg {
@@ -577,12 +812,8 @@ p + .main-btn {
     margin-top: 1.5rem;
     padding-top: 2rem;
   }
-  .details {
-    border-left: none;
-    padding-left: 0;
-  }
-  .details dd {
-    font-size: 1.1rem;
+  .background-grid, .project-grid {
+    grid-template-columns: minmax(0, 1fr);
   }
   .feature {
     max-width: 32rem;
@@ -631,6 +862,19 @@ p + .main-btn {
 @media (orientation: landscape) and (max-width: 27rem) {
   .home {
     padding: 1rem 0.5rem;
+  }
+  .page {
+    width: calc(100% - 1.5rem);
+  }
+  .page h1 {
+    font-size: clamp(1.75rem, 9vw, 2.65rem);
+  }
+  .page .main-btn {
+    gap: 0.5rem;
+    padding-left: 0.6rem;
+  }
+  .contact-links a {
+    gap: 0.5rem;
   }
   .portrait {
     align-self: start;

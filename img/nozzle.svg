@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="240" viewBox="0 0 500 240" fill="none">
+  <title>Nozzle contour and characteristic lines</title>
+  <defs>
+    <g id="half">
+      <path d="M40 43C94 43 104 94 151 94C191 94 245 25 457 25V14C244 14 185 80 151 80C108 80 94 30 40 30Z"
+            fill="#405970" stroke="#9ec4d9" stroke-width="1.6"/>
+      <path d="M40 43C94 43 104 94 151 94C191 94 245 25 457 25" stroke="#7cf6c4" stroke-width="3"/>
+      <path d="M151 94 163 120 197 80 226 120 300 43 390 120M151 94 173 120 215 72 253 120 337 34 433 120M151 94 185 120 237 63 287 120 385 28 457 94M151 94 201 120 263 54 330 120 437 25 457 44M151 94 226 120M163 120 173 90 201 120M173 120 184 86 226 120M197 80 253 120M215 72 287 120M237 63 330 120M263 54 390 120M300 43 433 120M337 34 457 105M385 28 457 67" stroke="#7bb3ce" stroke-width="1.1"/>
+      <path d="M40 65Q107 77 131 100T319 86Q389 75 457 77" stroke="#71eeb4" stroke-dasharray="6 6" opacity=".65"/>
+    </g>
+  </defs>
+  <use href="#half"/><use href="#half" transform="translate(0 240) scale(1 -1)"/>
+  <path d="M20 120H480M151 36V204" stroke="#a7c7da" stroke-dasharray="14 5 2 5" opacity=".75"/>
+</svg>

@@ -5,9 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About Me | Mridul Neupane</title>
     <link rel="icon" type="image/svg+xml" sizes="any" href="../img/icons/about.svg">
-    <meta name="description" content="Learn about Mridul Neupane’s background in Nepal, interest in aerospace engineering and programming skills.">
-    <link rel="stylesheet" href="../styles/styles.css?v=2">
-    <script src="../app.js?v=2" defer></script>
+    <meta name="description" content="Mridul Neupane’s aerospace engineering education, technical skills and languages.">
+    <link rel="stylesheet" href="../styles/styles.css?v=3">
+    <script src="../app.js?v=3" defer></script>
 </head>
 <body>
     <a class="skip" href="#main">Skip to content</a>
@@ -21,9 +21,9 @@
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 7a4 4 0 1 1-8 0 4 4 0 0 1 8 0ZM4 21a8 7 0 0 1 16 0"/></svg>
                 About Me
             </a>
-            <a href="../projects/">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h6l2 2h10v12H3zM3 11h18"/></svg>
-                Projects
+            <a href="../experience/">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2M4 6h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2ZM2 11l10 3 10-3M12 12v4"/></svg>
+                Experience
             </a>
             <a href="../research/">
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3h8m-6 0v7L4 20a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1l-6-10V3M8 14h8"/></svg>
@@ -48,22 +48,50 @@
             Mridul Neupane
         </a>
         <h1>About Me<span>.</span></h1>
-        <div class="split">
+        <p class="lead">I am an Aerospace Engineering Master’s student at Technische Universität Darmstadt.</p>
+        <p class="lead">My work spans structural mechanics, aircraft design, simulation, and computational engineering—from modeling lightweight structures and automating finite element workflows to flight simulation and sounding rocket payload integration. Across these projects, I focus on bridging physical systems with software-driven problem-solving to build practical, working solutions.</p>
+
+        <div class="background-grid section-rule">
             <section>
-                <h2>Hi, I’m Mridul Neupane.</h2>
-                <p>I’m based in Bhaktapur, Nepal. I want to design aircraft and study how they fly.</p>
-                <p>I also enjoy programming. I built this website as a place to share my projects and research interests.</p>
-                <a class="main-btn" href="../projects/">View projects</a>
+                <h2>Education</h2>
+                <ol class="timeline">
+                    <li>
+                        <p class="period">2025 – Present</p>
+                        <h3>M.Sc. in Aerospace Engineering</h3>
+                        <p>Technische Universität Darmstadt</p>
+                        <p>Two advanced design projects explored fatigue cracks in Inconel 718 and local buckling in stiffened shells.</p>
+                    </li>
+                    <li>
+                        <p class="period">2019 – 2024</p>
+                        <h3>Bachelor’s in Aerospace Engineering</h3>
+                        <p>Pulchowk Campus, Institute of Engineering<br>Tribhuvan University</p>
+                        <p>The undergraduate thesis focused on designing a sensor payload to collect atmospheric data during sounding rocket flights.</p>
+                    </li>
+                </ol>
             </section>
-            <dl class="details">
-                <dt>Education</dt>
-                <dd>Tribhuvan University, Nepal</dd>
-                <dt>Languages</dt>
-                <dd>Nepali and English</dd>
-                <dt>Programming and web skills</dt>
-                <dd>Python, HTML, CSS, JavaScript, React and Node.js</dd>
-            </dl>
+            <section>
+                <h2>Technical skills</h2>
+                <dl class="skills">
+                    <div><dt>Design &amp; CAD</dt><dd>CATIA, SolidWorks, Inkscape</dd></div>
+                    <div><dt>Manufacturing &amp; CAM</dt><dd>Vectric Aspire, RDWorks, CNC laser cutting</dd></div>
+                    <div><dt>Structural analysis</dt><dd>Abaqus, ANSYS</dd></div>
+                    <div><dt>Aerodynamics</dt><dd>ANSYS Fluent, XFLR5</dd></div>
+                    <div><dt>Flight &amp; rocketry</dt><dd>X-Plane, Plane Maker, OpenRocket</dd></div>
+                    <div><dt>Programming</dt><dd>Python, MATLAB, C, Arduino IDE</dd></div>
+                    <div><dt>Web development</dt><dd>HTML, CSS, JavaScript</dd></div>
+                </dl>
+            </section>
         </div>
+
+        <section class="section-rule">
+            <h2>Languages</h2>
+            <dl class="skills">
+                <div><dt>Nepali</dt><dd>Native</dd></div>
+                <div><dt>English</dt><dd>Fluent</dd></div>
+                <div><dt>German</dt><dd>Beginner</dd></div>
+            </dl>
+            <a class="main-btn" href="../experience/">View experience</a>
+        </section>
     </main>
 </body>
 </html>

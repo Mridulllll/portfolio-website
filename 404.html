@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page not found | Mridul Neupane</title>
+    <script>
+        // Old project bookmarks now point to sections on the Research page.
+        if (['/projects', '/projects/', '/projects/index.html'].includes(location.pathname)) {
+            location.replace('/research/' + location.search + (location.hash || '#academic-projects'));
+        }
+    </script>
+    <link rel="stylesheet" href="/styles/styles.css?v=3">
+</head>
+<body>
+    <main class="page">
+        <h1>Page not found<span>.</span></h1>
+        <p>Looking for a project? Visit the <a class="text-link" href="/research/#academic-projects">Research page</a>.</p>
+        <a class="main-btn" href="/">Return home</a>
+    </main>
+</body>
+</html>
