@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24">
+    <title>Projects</title>
+    <rect width="24" height="24" rx="5.25" fill="#191d2b"/>
+    <path d="M3 5.25h6.75L12 7.5h9v12H3ZM3 11.25h18"
+          fill="none" stroke="#41d88b" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

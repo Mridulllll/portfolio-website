@@ -12,7 +12,20 @@ function restoreTheme() {
 
 restoreTheme();
 
+// Directory links need an explicit filename when opened without a web server.
+function resolveLocalLinks() {
+    if (location.protocol !== 'file:') return;
+
+    for (const link of document.querySelectorAll('a[href]')) {
+        if (link.protocol === 'file:' && link.pathname.endsWith('/')) {
+            link.pathname += 'index.html';
+        }
+    }
+}
+
 document.addEventListener('DOMContentLoaded', () => {
+    resolveLocalLinks();
+
     const button = document.querySelector('.theme-btn');
 
     function updateButton() {
